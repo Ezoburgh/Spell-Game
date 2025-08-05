@@ -1,0 +1,1 @@
+Beberapa file dihapus seperti Vuforia Engine, dikarenakan kapasitas Github tidak mencukupi kami menyarankan untuk download vuforia Engine pada website resmi. Jika sudah mendownload pilih Assets -> Import Vuforia engine.
